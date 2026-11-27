@@ -6,7 +6,7 @@
 
 Download [the Windows x64 ZIP from GitHub Releases](https://github.com/devBramCraft/FlipperWare/releases/latest), extract it, and run `fw start` from Command Prompt in the extracted folder. The executable includes Python. Sign in to the OneDrive desktop app on the PC where you want to back up files.
 
-The public WinGet package ID is reserved here as `FlipperWare.FlipperWare`. Once the package is available in the community catalog, install it with the command below. Then open a new Command Prompt and run `fw start` from any folder.
+The [WinGet submission](https://github.com/microsoft/winget-pkgs/pull/491478) tracks catalog publication. Once the package is available in the community catalog, install it with the command below. Then open a new Command Prompt and run `fw start` from any folder.
 
 ```cmd
 winget install --id FlipperWare.FlipperWare --exact --source winget
